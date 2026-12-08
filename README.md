@@ -5,7 +5,7 @@ Analista Programador Universitario (UNPSJB) y estudiante de la Licenciatura en S
 - 🔭 Desarrollo full stack con **Python (FastAPI)** y **React + TypeScript**
 - 🌱 Próximamente: Forward Deployed Engineer en Coderhouse (2027)
 - 🏆 1.er puesto, categoría Innovación, Rally Latinoamericano de Innovación 2024
-- 📍 Gaiman, Chubut, Argentina · Abierto a trabajo remoto
+- 📍 Gaiman, Chubut, Argentina · Abierto a trabajo remoto y presencial
 - 💼 Buscando mi primera experiencia profesional como desarrollador
 
 ## 🛠️ Tecnologías
